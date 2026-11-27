@@ -1,5 +1,7 @@
 # NovaBank: Predictive Retention at Scale
 
+> **Archived.** This was an early version of the NovaBank project. The final version, which reframes the brief around the data's actual target (term-deposit subscription), is at **[novabank-campaign-targeting](https://github.com/andrizomai/novabank-campaign-targeting)**.
+
 **Quantic MSBA — Analytics Methods and Frameworks Project**
 August 2026
 
